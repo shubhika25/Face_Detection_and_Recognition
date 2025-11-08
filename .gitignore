@@ -1,0 +1,26 @@
+# Python
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+env/
+venv/
+instance/
+
+# Flask-specific
+*.sqlite
+*.db
+*.log
+tmp/
+
+# Editor/OS specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
