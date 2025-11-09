@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from .api import api_router # Import the router
 from .recognition_core import CORE # Import the initialized CORE
-
+import sys
 app = FastAPI(
     title="Face Recognition Microservice (ArcFace/RetinaFace)",
     version="1.0.0",
@@ -14,3 +14,5 @@ app.include_router(api_router)
 @app.get("/", tags=["Status"])
 def read_root():
     return {"status": "Service is running", "gallery_size": len(CORE.gallery_data) if CORE else "Error"}
+
+

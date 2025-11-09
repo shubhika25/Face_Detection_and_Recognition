@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+opencv-python
+numpy
+onnxruntime
+faiss-cpu
+pillow
+scikit-learn
+python-multipart
+deepface
+scipy
+tf-keras
+tensorflow
